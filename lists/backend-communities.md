@@ -1,8 +1,8 @@
 # Backend communities
 
-16 communities for Rust, Go, C#, PHP, Ruby, Julia and other backend languages.
+15 communities for Rust, Go, C#, PHP, Ruby, Julia and other backend languages.
 
-5 in 100k+, 6 in 25k to 100k, 3 in 5k to 25k, 2 in under 5k. By platform: 6 Forum, 6 Reddit, 4 Discord.
+5 in 100k+, 5 in 25k to 100k, 3 in 5k to 25k, 2 in under 5k. By platform: 6 Forum, 6 Reddit, 3 Discord.
 
 | Name | What it covers | Platform | Size band | Takes sponsors | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,6 @@
 | [C# Discord](https://discord.gg/csharp) | C# and .NET help for beginners and professionals. | Discord | 25k to 100k | Not stated | [Invite](https://discord.gg/csharp) |
 | [Discord Gophers](https://discord.gg/golang) | Go help channels, linked from go.dev. | Discord | 25k to 100k | Not stated | [Invite](https://discord.gg/golang) |
 | [Julia Discourse](https://discourse.julialang.org/) | Julia language community. | Forum | 25k to 100k | Not stated | [Forum](https://discourse.julialang.org/) |
-| [Laravel](https://discord.gg/laravel) | Laravel PHP community, linked from the Laravel docs. | Discord | 25k to 100k | Not stated | [Invite](https://discord.gg/laravel) |
 | [r/rails](https://www.reddit.com/r/rails/) | Ruby on Rails developers. | Reddit | 25k to 100k | Not stated | [Subreddit](https://www.reddit.com/r/rails/) |
 | [Rust Users Forum](https://users.rust-lang.org/) | Help and discussion for Rust programmers. | Forum | 25k to 100k | Not stated | [Forum](https://users.rust-lang.org/) |
 | [Go Forum](https://forum.golangbridge.org/) | Go help from Gopher Academy and Go Bridge. | Forum | 5k to 25k | Not stated | [Forum](https://forum.golangbridge.org/) |

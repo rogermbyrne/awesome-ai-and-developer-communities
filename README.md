@@ -1,10 +1,10 @@
 # Developer and AI communities to reach in 2027
 
-This is a list of 170 developer and AI communities, current as of November 2026, for anyone planning to reach developers in 2027, whether by sponsoring, partnering or showing up in the help channels. It covers what people search for as developer communities, programming Discord servers and AI communities. Open a topic page, or the list of communities with a public size of 100,000 or more. BuySellAds runs sponsorships with developer newsletters, creators and communities on [BuySellAds Discover](https://www.buysellads.com/discover?utm_source=github&utm_medium=referral&utm_campaign=awesome-communities).
+This is a list of 169 developer and AI communities, current as of November 2026, for anyone planning to reach developers in 2027, whether by sponsoring, partnering or showing up in the help channels. It covers what people search for as developer communities, programming Discord servers and AI communities. Open a topic page, or the list of communities with a public size of 100,000 or more. BuySellAds runs sponsorships with developer newsletters, creators and communities on [BuySellAds Discover](https://www.buysellads.com/discover?utm_source=github&utm_medium=referral&utm_campaign=awesome-communities).
 
 Every community here showed public activity in the 90 days before November 26, 2026, and nearly all of them within the last few days. What counts as activity depends on the platform, and each row's evidence and date are in [data/communities.csv](data/communities.csv). Discord, Slack, forum, Mastodon and Lemmy links are ones the project or company publishes on its own site, docs or GitHub organization. Size bands use only a member count the community publishes or a public page shows, read in November 2026: a Discord invite page, a subreddit's subscriber count, a forum's about page, or the community's own site. A community with no public number goes under unknown. We don't guess.
 
-BuySellAds keeps this list, and we sell sponsorships on 6 of these community sites. If the name links to a BuySellAds Discover page, that's one we sell. Everything else links to the community's own page or invite. Being listed doesn't mean a community takes sponsors, and for 164 of them we found no public statement either way. The Takes sponsors column says Yes only when the community states it publicly, with a link to where.
+BuySellAds keeps this list, and we sell sponsorships on 6 of these community sites. If the name links to a BuySellAds Discover page, that's one we sell. Everything else links to the community's own page or invite. Being listed doesn't mean a community takes sponsors, and for 163 of them we found no public statement either way. The Takes sponsors column says Yes only when the community states it publicly, with a link to where.
 
 ## Contents
 
@@ -24,7 +24,7 @@ BuySellAds keeps this list, and we sell sponsorships on 6 of these community sit
 | General programming | 13 | [Programming communities](lists/programming-communities.md) |
 | Web and JavaScript | 27 | [Web and JavaScript communities](lists/web-communities.md) |
 | Python | 10 | [Python communities](lists/python-communities.md) |
-| Backend languages and systems | 16 | [Backend communities](lists/backend-communities.md) |
+| Backend languages and systems | 15 | [Backend communities](lists/backend-communities.md) |
 | Mobile | 7 | [Mobile communities](lists/mobile-communities.md) |
 | DevOps, cloud and databases | 23 | [DevOps communities](lists/devops-communities.md) |
 | Security | 7 | [Security communities](lists/security-communities.md) |
@@ -40,7 +40,7 @@ Size bands use the public member count each community shows, read November 26, 2
 | Public members | Communities | Page |
 | --- | ---: | --- |
 | 100k+ | 73 | [Largest developer and AI communities](lists/largest-developer-communities.md) |
-| 25k to 100k | 49 | [Browse by topic](#browse-by-topic) |
+| 25k to 100k | 48 | [Browse by topic](#browse-by-topic) |
 | 5k to 25k | 36 | [Browse by topic](#browse-by-topic) |
 | under 5k | 6 | [Browse by topic](#browse-by-topic) |
 | unknown (no public figure) | 6 | [Browse by topic](#browse-by-topic) |
